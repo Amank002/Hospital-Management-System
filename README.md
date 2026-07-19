@@ -39,7 +39,7 @@ http://127.0.0.1:8000/
 ## 🌐 Live Demo
 **Vercel:** hospital-management-system-phi-six.vercel.app
 
-> Replace the URL above with your deployed Vercel link.
+hospital-management-system-phi-six.vercel.app
 
 ## 👨‍💻 Author
 
